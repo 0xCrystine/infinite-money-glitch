@@ -1,0 +1,26 @@
+{
+  "updatedAt": 1771220159487,
+  "quotes": [
+    {
+      "source": "cetus",
+      "pair": "SUI/USDC",
+      "price": 3.4521,
+      "bid": 3.451,
+      "ask": 3.4532
+    },
+    {
+      "source": "turbos",
+      "pair": "SUI/USDC",
+      "price": 3.4567,
+      "bid": 3.4555,
+      "ask": 3.4579
+    },
+    {
+      "source": "binance",
+      "pair": "SUI/USDC",
+      "price": 3.4545,
+      "bid": 3.454,
+      "ask": 3.455
+    }
+  ]
+}

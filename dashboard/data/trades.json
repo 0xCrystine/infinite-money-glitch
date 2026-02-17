@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "time": 1771212959487,
+    "direction": "cetus→turbos",
+    "amountSUI": 5,
+    "profit": 0.032,
+    "status": "simulated",
+    "txDigest": null
+  },
+  {
+    "id": 2,
+    "time": 1771214759487,
+    "direction": "turbos→cetus",
+    "amountSUI": 5,
+    "profit": -0.005,
+    "status": "simulated",
+    "txDigest": null
+  },
+  {
+    "id": 3,
+    "time": 1771216559487,
+    "direction": "cetus→turbos",
+    "amountSUI": 5,
+    "profit": 0.041,
+    "status": "simulated",
+    "txDigest": null
+  }
+]

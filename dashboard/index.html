@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>∞ Infinite Money Glitch — Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">∞ <span>Infinite Money Glitch</span></div>
+    <div class="header-right">
+      <span id="mode-badge" class="badge badge-dry">DRY RUN</span>
+      <span id="clock"></span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Row 1: Status cards -->
+    <section class="cards">
+      <div class="card">
+        <div class="card-label">Uptime</div>
+        <div class="card-value" id="uptime">--</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Scans</div>
+        <div class="card-value" id="scans">--</div>
+      </div>
+      <div class="card">
+        <div class="card-label">SUI Balance</div>
+        <div class="card-value" id="sui-bal">--</div>
+      </div>
+      <div class="card">
+        <div class="card-label">USDC Balance</div>
+        <div class="card-value" id="usdc-bal">--</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Cumulative P&L</div>
+        <div class="card-value" id="cum-pnl">--</div>
+      </div>
+    </section>
+
+    <!-- Row 2: Prices + P&L chart -->
+    <section class="row2">
+      <div class="panel" id="price-panel">
+        <h2>📊 DEX Prices — SUI/USDC</h2>
+        <table>
+          <thead><tr><th>Source</th><th>Price</th><th>Bid</th><th>Ask</th></tr></thead>
+          <tbody id="price-tbody"></tbody>
+        </table>
+        <div class="spread-info" id="spread-info"></div>
+      </div>
+      <div class="panel chart-panel">
+        <h2>📈 Cumulative P&L</h2>
+        <canvas id="pnl-chart"></canvas>
+      </div>
+    </section>
+
+    <!-- Row 3: Opportunities + Trades -->
+    <section class="row2">
+      <div class="panel">
+        <h2>🎯 Arbitrage Opportunities</h2>
+        <table>
+          <thead><tr><th>Time</th><th>Buy</th><th>Sell</th><th>Spread</th><th>Est. Profit</th></tr></thead>
+          <tbody id="opp-tbody"></tbody>
+        </table>
+        <div class="empty-msg" id="opp-empty">No opportunities detected yet</div>
+      </div>
+      <div class="panel">
+        <h2>📜 Trade History</h2>
+        <table>
+          <thead><tr><th>Time</th><th>Direction</th><th>Amount</th><th>Profit</th><th>Status</th></tr></thead>
+          <tbody id="trade-tbody"></tbody>
+        </table>
+        <div class="empty-msg" id="trade-empty">No trades yet</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Wallet: <code id="wallet-addr"></code> · Auto-refresh 5s
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

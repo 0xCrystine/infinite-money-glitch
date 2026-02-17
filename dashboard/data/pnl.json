@@ -1,0 +1,18 @@
+{
+  "startingCapital": 210,
+  "currentCapital": 210.068,
+  "history": [
+    {
+      "time": 1771212959487,
+      "cumProfit": 0.032
+    },
+    {
+      "time": 1771214759487,
+      "cumProfit": 0.027
+    },
+    {
+      "time": 1771216559487,
+      "cumProfit": 0.068
+    }
+  ]
+}
