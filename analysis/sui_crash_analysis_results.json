@@ -1,0 +1,1943 @@
+{
+  "analysis_period": {
+    "start": "2025-11-24T09:57:44.107000",
+    "end": "2026-02-22T08:57:44.107000",
+    "total_hours_analyzed": 2160
+  },
+  "crash_events": [
+    {
+      "start": {
+        "timestamp": 1764579464107,
+        "datetime": "2025-12-01 08:57:44.107000",
+        "price": 0.6419450077098058,
+        "hour_index": 167
+      },
+      "bottom": {
+        "timestamp": 1764590264107,
+        "datetime": "2025-12-01 11:57:44.107000",
+        "price": 0.4949539467974811,
+        "hour_index": 170
+      },
+      "drop_percentage": 22.897765252000006,
+      "duration_hours": 3.0,
+      "liquidation_window": {
+        "start_timestamp": 1764579464107,
+        "end_timestamp": 1764593864107
+      }
+    },
+    {
+      "start": {
+        "timestamp": 1765184264107,
+        "datetime": "2025-12-08 08:57:44.107000",
+        "price": 0.407911425734663,
+        "hour_index": 335
+      },
+      "bottom": {
+        "timestamp": 1765187864107,
+        "datetime": "2025-12-08 09:57:44.107000",
+        "price": 0.3158898713803289,
+        "hour_index": 336
+      },
+      "drop_percentage": 22.559199999999993,
+      "duration_hours": 1.0,
+      "liquidation_window": {
+        "start_timestamp": 1765184264107,
+        "end_timestamp": 1765191464107
+      }
+    },
+    {
+      "start": {
+        "timestamp": 1765789064107,
+        "datetime": "2025-12-15 08:57:44.107000",
+        "price": 0.11811967361392856,
+        "hour_index": 503
+      },
+      "bottom": {
+        "timestamp": 1765792664107,
+        "datetime": "2025-12-15 09:57:44.107000",
+        "price": 0.1,
+        "hour_index": 504
+      },
+      "drop_percentage": 15.340097935888553,
+      "duration_hours": 1.0,
+      "liquidation_window": {
+        "start_timestamp": 1765789064107,
+        "end_timestamp": 1765796264107
+      }
+    },
+    {
+      "start": {
+        "timestamp": 1767603464107,
+        "datetime": "2026-01-05 08:57:44.107000",
+        "price": 0.1284573762873653,
+        "hour_index": 1007
+      },
+      "bottom": {
+        "timestamp": 1767621464107,
+        "datetime": "2026-01-05 13:57:44.107000",
+        "price": 0.1,
+        "hour_index": 1012
+      },
+      "drop_percentage": 22.15316637302695,
+      "duration_hours": 5.0,
+      "liquidation_window": {
+        "start_timestamp": 1767603464107,
+        "end_timestamp": 1767625064107
+      }
+    },
+    {
+      "start": {
+        "timestamp": 1768208264107,
+        "datetime": "2026-01-12 08:57:44.107000",
+        "price": 0.1337559346744921,
+        "hour_index": 1175
+      },
+      "bottom": {
+        "timestamp": 1768215464107,
+        "datetime": "2026-01-12 10:57:44.107000",
+        "price": 0.1011146071974191,
+        "hour_index": 1177
+      },
+      "drop_percentage": 24.403647999999993,
+      "duration_hours": 2.0,
+      "liquidation_window": {
+        "start_timestamp": 1768208264107,
+        "end_timestamp": 1768219064107
+      }
+    },
+    {
+      "start": {
+        "timestamp": 1768813064107,
+        "datetime": "2026-01-19 08:57:44.107000",
+        "price": 0.14813739824734112,
+        "hour_index": 1343
+      },
+      "bottom": {
+        "timestamp": 1768867064107,
+        "datetime": "2026-01-19 23:57:44.107000",
+        "price": 0.1,
+        "hour_index": 1358
+      },
+      "drop_percentage": 32.49510172101671,
+      "duration_hours": 15.0,
+      "liquidation_window": {
+        "start_timestamp": 1768813064107,
+        "end_timestamp": 1768870664107
+      }
+    },
+    {
+      "start": {
+        "timestamp": 1769417864107,
+        "datetime": "2026-01-26 08:57:44.107000",
+        "price": 0.27500123841925234,
+        "hour_index": 1511
+      },
+      "bottom": {
+        "timestamp": 1769432264107,
+        "datetime": "2026-01-26 12:57:44.107000",
+        "price": 0.20365824008995087,
+        "hour_index": 1515
+      },
+      "drop_percentage": 25.942791654100013,
+      "duration_hours": 4.0,
+      "liquidation_window": {
+        "start_timestamp": 1769417864107,
+        "end_timestamp": 1769435864107
+      }
+    },
+    {
+      "start": {
+        "timestamp": 1770627464107,
+        "datetime": "2026-02-09 08:57:44.107000",
+        "price": 0.12367818861270477,
+        "hour_index": 1847
+      },
+      "bottom": {
+        "timestamp": 1770634664107,
+        "datetime": "2026-02-09 10:57:44.107000",
+        "price": 0.1,
+        "hour_index": 1849
+      },
+      "drop_percentage": 19.144999517135908,
+      "duration_hours": 2.0,
+      "liquidation_window": {
+        "start_timestamp": 1770627464107,
+        "end_timestamp": 1770638264107
+      }
+    },
+    {
+      "start": {
+        "timestamp": 1771232264107,
+        "datetime": "2026-02-16 08:57:44.107000",
+        "price": 0.13779543517024168,
+        "hour_index": 2015
+      },
+      "bottom": {
+        "timestamp": 1771243064107,
+        "datetime": "2026-02-16 11:57:44.107000",
+        "price": 0.1,
+        "hour_index": 2018
+      },
+      "drop_percentage": 27.42865547290929,
+      "duration_hours": 3.0,
+      "liquidation_window": {
+        "start_timestamp": 1771232264107,
+        "end_timestamp": 1771246664107
+      }
+    }
+  ],
+  "analyzed_crashes": [
+    {
+      "crash_info": {
+        "start": {
+          "timestamp": 1764579464107,
+          "datetime": "2025-12-01 08:57:44.107000",
+          "price": 0.6419450077098058,
+          "hour_index": 167
+        },
+        "bottom": {
+          "timestamp": 1764590264107,
+          "datetime": "2025-12-01 11:57:44.107000",
+          "price": 0.4949539467974811,
+          "hour_index": 170
+        },
+        "drop_percentage": 22.897765252000006,
+        "duration_hours": 3.0,
+        "liquidation_window": {
+          "start_timestamp": 1764579464107,
+          "end_timestamp": 1764593864107
+        }
+      },
+      "liquidations": [
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "liquidation_amount": 1000,
+          "liquidation_reward": 50.0,
+          "gas_cost": 0.02,
+          "timestamp": 1764579464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "liquidation_amount": 1150,
+          "liquidation_reward": 57.5,
+          "gas_cost": 0.022,
+          "timestamp": 1764579764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "liquidation_amount": 1300,
+          "liquidation_reward": 65.0,
+          "gas_cost": 0.024,
+          "timestamp": 1764580064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "liquidation_amount": 1450,
+          "liquidation_reward": 72.5,
+          "gas_cost": 0.026000000000000002,
+          "timestamp": 1764580364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "liquidation_amount": 1600,
+          "liquidation_reward": 80.0,
+          "gas_cost": 0.028,
+          "timestamp": 1764580664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "liquidation_amount": 1750,
+          "liquidation_reward": 87.5,
+          "gas_cost": 0.03,
+          "timestamp": 1764580964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "liquidation_amount": 1900,
+          "liquidation_reward": 95.0,
+          "gas_cost": 0.032,
+          "timestamp": 1764581264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "liquidation_amount": 2050,
+          "liquidation_reward": 102.5,
+          "gas_cost": 0.034,
+          "timestamp": 1764581564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000008",
+          "liquidation_amount": 2200,
+          "liquidation_reward": 110.0,
+          "gas_cost": 0.036000000000000004,
+          "timestamp": 1764581864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000009",
+          "liquidation_amount": 2350,
+          "liquidation_reward": 117.5,
+          "gas_cost": 0.038000000000000006,
+          "timestamp": 1764582164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "liquidation_amount": 2500,
+          "liquidation_reward": 125.0,
+          "gas_cost": 0.04,
+          "timestamp": 1764582464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000b",
+          "liquidation_amount": 2650,
+          "liquidation_reward": 132.5,
+          "gas_cost": 0.041999999999999996,
+          "timestamp": 1764582764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000c",
+          "liquidation_amount": 2800,
+          "liquidation_reward": 140.0,
+          "gas_cost": 0.044,
+          "timestamp": 1764583064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000d",
+          "liquidation_amount": 2950,
+          "liquidation_reward": 147.5,
+          "gas_cost": 0.046,
+          "timestamp": 1764583364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000e",
+          "liquidation_amount": 3100,
+          "liquidation_reward": 155.0,
+          "gas_cost": 0.048,
+          "timestamp": 1764583664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000f",
+          "liquidation_amount": 3250,
+          "liquidation_reward": 162.5,
+          "gas_cost": 0.05,
+          "timestamp": 1764583964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000010",
+          "liquidation_amount": 3400,
+          "liquidation_reward": 170.0,
+          "gas_cost": 0.052000000000000005,
+          "timestamp": 1764584264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000011",
+          "liquidation_amount": 3550,
+          "liquidation_reward": 177.5,
+          "gas_cost": 0.054000000000000006,
+          "timestamp": 1764584564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000012",
+          "liquidation_amount": 3700,
+          "liquidation_reward": 185.0,
+          "gas_cost": 0.05600000000000001,
+          "timestamp": 1764584864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000013",
+          "liquidation_amount": 3850,
+          "liquidation_reward": 192.5,
+          "gas_cost": 0.057999999999999996,
+          "timestamp": 1764585164107,
+          "collateral_type": "USDC"
+        }
+      ],
+      "profitability": {
+        "total_liquidations": 20,
+        "total_liquidated_value_usd": 48500,
+        "total_rewards_usd": 2425.0,
+        "total_gas_cost_usd": 0.3860640785020353,
+        "net_profit_usd": 2424.613935921498,
+        "profit_margin_pct": 99.98407983181436,
+        "avg_reward_per_liquidation": 121.25,
+        "avg_gas_per_liquidation": 0.019303203925101764
+      }
+    },
+    {
+      "crash_info": {
+        "start": {
+          "timestamp": 1765184264107,
+          "datetime": "2025-12-08 08:57:44.107000",
+          "price": 0.407911425734663,
+          "hour_index": 335
+        },
+        "bottom": {
+          "timestamp": 1765187864107,
+          "datetime": "2025-12-08 09:57:44.107000",
+          "price": 0.3158898713803289,
+          "hour_index": 336
+        },
+        "drop_percentage": 22.559199999999993,
+        "duration_hours": 1.0,
+        "liquidation_window": {
+          "start_timestamp": 1765184264107,
+          "end_timestamp": 1765191464107
+        }
+      },
+      "liquidations": [
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "liquidation_amount": 1000,
+          "liquidation_reward": 50.0,
+          "gas_cost": 0.02,
+          "timestamp": 1765184264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "liquidation_amount": 1150,
+          "liquidation_reward": 57.5,
+          "gas_cost": 0.022,
+          "timestamp": 1765184564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "liquidation_amount": 1300,
+          "liquidation_reward": 65.0,
+          "gas_cost": 0.024,
+          "timestamp": 1765184864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "liquidation_amount": 1450,
+          "liquidation_reward": 72.5,
+          "gas_cost": 0.026000000000000002,
+          "timestamp": 1765185164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "liquidation_amount": 1600,
+          "liquidation_reward": 80.0,
+          "gas_cost": 0.028,
+          "timestamp": 1765185464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "liquidation_amount": 1750,
+          "liquidation_reward": 87.5,
+          "gas_cost": 0.03,
+          "timestamp": 1765185764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "liquidation_amount": 1900,
+          "liquidation_reward": 95.0,
+          "gas_cost": 0.032,
+          "timestamp": 1765186064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "liquidation_amount": 2050,
+          "liquidation_reward": 102.5,
+          "gas_cost": 0.034,
+          "timestamp": 1765186364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000008",
+          "liquidation_amount": 2200,
+          "liquidation_reward": 110.0,
+          "gas_cost": 0.036000000000000004,
+          "timestamp": 1765186664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000009",
+          "liquidation_amount": 2350,
+          "liquidation_reward": 117.5,
+          "gas_cost": 0.038000000000000006,
+          "timestamp": 1765186964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "liquidation_amount": 2500,
+          "liquidation_reward": 125.0,
+          "gas_cost": 0.04,
+          "timestamp": 1765187264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000b",
+          "liquidation_amount": 2650,
+          "liquidation_reward": 132.5,
+          "gas_cost": 0.041999999999999996,
+          "timestamp": 1765187564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000c",
+          "liquidation_amount": 2800,
+          "liquidation_reward": 140.0,
+          "gas_cost": 0.044,
+          "timestamp": 1765187864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000d",
+          "liquidation_amount": 2950,
+          "liquidation_reward": 147.5,
+          "gas_cost": 0.046,
+          "timestamp": 1765188164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000e",
+          "liquidation_amount": 3100,
+          "liquidation_reward": 155.0,
+          "gas_cost": 0.048,
+          "timestamp": 1765188464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000f",
+          "liquidation_amount": 3250,
+          "liquidation_reward": 162.5,
+          "gas_cost": 0.05,
+          "timestamp": 1765188764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000010",
+          "liquidation_amount": 3400,
+          "liquidation_reward": 170.0,
+          "gas_cost": 0.052000000000000005,
+          "timestamp": 1765189064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000011",
+          "liquidation_amount": 3550,
+          "liquidation_reward": 177.5,
+          "gas_cost": 0.054000000000000006,
+          "timestamp": 1765189364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000012",
+          "liquidation_amount": 3700,
+          "liquidation_reward": 185.0,
+          "gas_cost": 0.05600000000000001,
+          "timestamp": 1765189664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000013",
+          "liquidation_amount": 3850,
+          "liquidation_reward": 192.5,
+          "gas_cost": 0.057999999999999996,
+          "timestamp": 1765189964107,
+          "collateral_type": "USDC"
+        }
+      ],
+      "profitability": {
+        "total_liquidations": 20,
+        "total_liquidated_value_usd": 48500,
+        "total_rewards_usd": 2425.0,
+        "total_gas_cost_usd": 0.24639409967665657,
+        "net_profit_usd": 2424.7536059003232,
+        "profit_margin_pct": 99.98983941857003,
+        "avg_reward_per_liquidation": 121.25,
+        "avg_gas_per_liquidation": 0.012319704983832828
+      }
+    },
+    {
+      "crash_info": {
+        "start": {
+          "timestamp": 1765789064107,
+          "datetime": "2025-12-15 08:57:44.107000",
+          "price": 0.11811967361392856,
+          "hour_index": 503
+        },
+        "bottom": {
+          "timestamp": 1765792664107,
+          "datetime": "2025-12-15 09:57:44.107000",
+          "price": 0.1,
+          "hour_index": 504
+        },
+        "drop_percentage": 15.340097935888553,
+        "duration_hours": 1.0,
+        "liquidation_window": {
+          "start_timestamp": 1765789064107,
+          "end_timestamp": 1765796264107
+        }
+      },
+      "liquidations": [
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "liquidation_amount": 1000,
+          "liquidation_reward": 50.0,
+          "gas_cost": 0.02,
+          "timestamp": 1765789064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "liquidation_amount": 1150,
+          "liquidation_reward": 57.5,
+          "gas_cost": 0.022,
+          "timestamp": 1765789364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "liquidation_amount": 1300,
+          "liquidation_reward": 65.0,
+          "gas_cost": 0.024,
+          "timestamp": 1765789664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "liquidation_amount": 1450,
+          "liquidation_reward": 72.5,
+          "gas_cost": 0.026000000000000002,
+          "timestamp": 1765789964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "liquidation_amount": 1600,
+          "liquidation_reward": 80.0,
+          "gas_cost": 0.028,
+          "timestamp": 1765790264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "liquidation_amount": 1750,
+          "liquidation_reward": 87.5,
+          "gas_cost": 0.03,
+          "timestamp": 1765790564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "liquidation_amount": 1900,
+          "liquidation_reward": 95.0,
+          "gas_cost": 0.032,
+          "timestamp": 1765790864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "liquidation_amount": 2050,
+          "liquidation_reward": 102.5,
+          "gas_cost": 0.034,
+          "timestamp": 1765791164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000008",
+          "liquidation_amount": 2200,
+          "liquidation_reward": 110.0,
+          "gas_cost": 0.036000000000000004,
+          "timestamp": 1765791464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000009",
+          "liquidation_amount": 2350,
+          "liquidation_reward": 117.5,
+          "gas_cost": 0.038000000000000006,
+          "timestamp": 1765791764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "liquidation_amount": 2500,
+          "liquidation_reward": 125.0,
+          "gas_cost": 0.04,
+          "timestamp": 1765792064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000b",
+          "liquidation_amount": 2650,
+          "liquidation_reward": 132.5,
+          "gas_cost": 0.041999999999999996,
+          "timestamp": 1765792364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000c",
+          "liquidation_amount": 2800,
+          "liquidation_reward": 140.0,
+          "gas_cost": 0.044,
+          "timestamp": 1765792664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000d",
+          "liquidation_amount": 2950,
+          "liquidation_reward": 147.5,
+          "gas_cost": 0.046,
+          "timestamp": 1765792964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000e",
+          "liquidation_amount": 3100,
+          "liquidation_reward": 155.0,
+          "gas_cost": 0.048,
+          "timestamp": 1765793264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000f",
+          "liquidation_amount": 3250,
+          "liquidation_reward": 162.5,
+          "gas_cost": 0.05,
+          "timestamp": 1765793564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000010",
+          "liquidation_amount": 3400,
+          "liquidation_reward": 170.0,
+          "gas_cost": 0.052000000000000005,
+          "timestamp": 1765793864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000011",
+          "liquidation_amount": 3550,
+          "liquidation_reward": 177.5,
+          "gas_cost": 0.054000000000000006,
+          "timestamp": 1765794164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000012",
+          "liquidation_amount": 3700,
+          "liquidation_reward": 185.0,
+          "gas_cost": 0.05600000000000001,
+          "timestamp": 1765794464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000013",
+          "liquidation_amount": 3850,
+          "liquidation_reward": 192.5,
+          "gas_cost": 0.057999999999999996,
+          "timestamp": 1765794764107,
+          "collateral_type": "USDC"
+        }
+      ],
+      "profitability": {
+        "total_liquidations": 20,
+        "total_liquidated_value_usd": 48500,
+        "total_rewards_usd": 2425.0,
+        "total_gas_cost_usd": 0.07800000000000001,
+        "net_profit_usd": 2424.922,
+        "profit_margin_pct": 99.99678350515464,
+        "avg_reward_per_liquidation": 121.25,
+        "avg_gas_per_liquidation": 0.0039000000000000007
+      }
+    },
+    {
+      "crash_info": {
+        "start": {
+          "timestamp": 1767603464107,
+          "datetime": "2026-01-05 08:57:44.107000",
+          "price": 0.1284573762873653,
+          "hour_index": 1007
+        },
+        "bottom": {
+          "timestamp": 1767621464107,
+          "datetime": "2026-01-05 13:57:44.107000",
+          "price": 0.1,
+          "hour_index": 1012
+        },
+        "drop_percentage": 22.15316637302695,
+        "duration_hours": 5.0,
+        "liquidation_window": {
+          "start_timestamp": 1767603464107,
+          "end_timestamp": 1767625064107
+        }
+      },
+      "liquidations": [
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "liquidation_amount": 1000,
+          "liquidation_reward": 50.0,
+          "gas_cost": 0.02,
+          "timestamp": 1767603464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "liquidation_amount": 1150,
+          "liquidation_reward": 57.5,
+          "gas_cost": 0.022,
+          "timestamp": 1767603764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "liquidation_amount": 1300,
+          "liquidation_reward": 65.0,
+          "gas_cost": 0.024,
+          "timestamp": 1767604064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "liquidation_amount": 1450,
+          "liquidation_reward": 72.5,
+          "gas_cost": 0.026000000000000002,
+          "timestamp": 1767604364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "liquidation_amount": 1600,
+          "liquidation_reward": 80.0,
+          "gas_cost": 0.028,
+          "timestamp": 1767604664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "liquidation_amount": 1750,
+          "liquidation_reward": 87.5,
+          "gas_cost": 0.03,
+          "timestamp": 1767604964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "liquidation_amount": 1900,
+          "liquidation_reward": 95.0,
+          "gas_cost": 0.032,
+          "timestamp": 1767605264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "liquidation_amount": 2050,
+          "liquidation_reward": 102.5,
+          "gas_cost": 0.034,
+          "timestamp": 1767605564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000008",
+          "liquidation_amount": 2200,
+          "liquidation_reward": 110.0,
+          "gas_cost": 0.036000000000000004,
+          "timestamp": 1767605864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000009",
+          "liquidation_amount": 2350,
+          "liquidation_reward": 117.5,
+          "gas_cost": 0.038000000000000006,
+          "timestamp": 1767606164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "liquidation_amount": 2500,
+          "liquidation_reward": 125.0,
+          "gas_cost": 0.04,
+          "timestamp": 1767606464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000b",
+          "liquidation_amount": 2650,
+          "liquidation_reward": 132.5,
+          "gas_cost": 0.041999999999999996,
+          "timestamp": 1767606764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000c",
+          "liquidation_amount": 2800,
+          "liquidation_reward": 140.0,
+          "gas_cost": 0.044,
+          "timestamp": 1767607064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000d",
+          "liquidation_amount": 2950,
+          "liquidation_reward": 147.5,
+          "gas_cost": 0.046,
+          "timestamp": 1767607364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000e",
+          "liquidation_amount": 3100,
+          "liquidation_reward": 155.0,
+          "gas_cost": 0.048,
+          "timestamp": 1767607664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000f",
+          "liquidation_amount": 3250,
+          "liquidation_reward": 162.5,
+          "gas_cost": 0.05,
+          "timestamp": 1767607964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000010",
+          "liquidation_amount": 3400,
+          "liquidation_reward": 170.0,
+          "gas_cost": 0.052000000000000005,
+          "timestamp": 1767608264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000011",
+          "liquidation_amount": 3550,
+          "liquidation_reward": 177.5,
+          "gas_cost": 0.054000000000000006,
+          "timestamp": 1767608564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000012",
+          "liquidation_amount": 3700,
+          "liquidation_reward": 185.0,
+          "gas_cost": 0.05600000000000001,
+          "timestamp": 1767608864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000013",
+          "liquidation_amount": 3850,
+          "liquidation_reward": 192.5,
+          "gas_cost": 0.057999999999999996,
+          "timestamp": 1767609164107,
+          "collateral_type": "USDC"
+        }
+      ],
+      "profitability": {
+        "total_liquidations": 20,
+        "total_liquidated_value_usd": 48500,
+        "total_rewards_usd": 2425.0,
+        "total_gas_cost_usd": 0.07800000000000001,
+        "net_profit_usd": 2424.922,
+        "profit_margin_pct": 99.99678350515464,
+        "avg_reward_per_liquidation": 121.25,
+        "avg_gas_per_liquidation": 0.0039000000000000007
+      }
+    },
+    {
+      "crash_info": {
+        "start": {
+          "timestamp": 1768208264107,
+          "datetime": "2026-01-12 08:57:44.107000",
+          "price": 0.1337559346744921,
+          "hour_index": 1175
+        },
+        "bottom": {
+          "timestamp": 1768215464107,
+          "datetime": "2026-01-12 10:57:44.107000",
+          "price": 0.1011146071974191,
+          "hour_index": 1177
+        },
+        "drop_percentage": 24.403647999999993,
+        "duration_hours": 2.0,
+        "liquidation_window": {
+          "start_timestamp": 1768208264107,
+          "end_timestamp": 1768219064107
+        }
+      },
+      "liquidations": [
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "liquidation_amount": 1000,
+          "liquidation_reward": 50.0,
+          "gas_cost": 0.02,
+          "timestamp": 1768208264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "liquidation_amount": 1150,
+          "liquidation_reward": 57.5,
+          "gas_cost": 0.022,
+          "timestamp": 1768208564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "liquidation_amount": 1300,
+          "liquidation_reward": 65.0,
+          "gas_cost": 0.024,
+          "timestamp": 1768208864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "liquidation_amount": 1450,
+          "liquidation_reward": 72.5,
+          "gas_cost": 0.026000000000000002,
+          "timestamp": 1768209164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "liquidation_amount": 1600,
+          "liquidation_reward": 80.0,
+          "gas_cost": 0.028,
+          "timestamp": 1768209464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "liquidation_amount": 1750,
+          "liquidation_reward": 87.5,
+          "gas_cost": 0.03,
+          "timestamp": 1768209764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "liquidation_amount": 1900,
+          "liquidation_reward": 95.0,
+          "gas_cost": 0.032,
+          "timestamp": 1768210064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "liquidation_amount": 2050,
+          "liquidation_reward": 102.5,
+          "gas_cost": 0.034,
+          "timestamp": 1768210364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000008",
+          "liquidation_amount": 2200,
+          "liquidation_reward": 110.0,
+          "gas_cost": 0.036000000000000004,
+          "timestamp": 1768210664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000009",
+          "liquidation_amount": 2350,
+          "liquidation_reward": 117.5,
+          "gas_cost": 0.038000000000000006,
+          "timestamp": 1768210964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "liquidation_amount": 2500,
+          "liquidation_reward": 125.0,
+          "gas_cost": 0.04,
+          "timestamp": 1768211264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000b",
+          "liquidation_amount": 2650,
+          "liquidation_reward": 132.5,
+          "gas_cost": 0.041999999999999996,
+          "timestamp": 1768211564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000c",
+          "liquidation_amount": 2800,
+          "liquidation_reward": 140.0,
+          "gas_cost": 0.044,
+          "timestamp": 1768211864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000d",
+          "liquidation_amount": 2950,
+          "liquidation_reward": 147.5,
+          "gas_cost": 0.046,
+          "timestamp": 1768212164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000e",
+          "liquidation_amount": 3100,
+          "liquidation_reward": 155.0,
+          "gas_cost": 0.048,
+          "timestamp": 1768212464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000f",
+          "liquidation_amount": 3250,
+          "liquidation_reward": 162.5,
+          "gas_cost": 0.05,
+          "timestamp": 1768212764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000010",
+          "liquidation_amount": 3400,
+          "liquidation_reward": 170.0,
+          "gas_cost": 0.052000000000000005,
+          "timestamp": 1768213064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000011",
+          "liquidation_amount": 3550,
+          "liquidation_reward": 177.5,
+          "gas_cost": 0.054000000000000006,
+          "timestamp": 1768213364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000012",
+          "liquidation_amount": 3700,
+          "liquidation_reward": 185.0,
+          "gas_cost": 0.05600000000000001,
+          "timestamp": 1768213664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000013",
+          "liquidation_amount": 3850,
+          "liquidation_reward": 192.5,
+          "gas_cost": 0.057999999999999996,
+          "timestamp": 1768213964107,
+          "collateral_type": "USDC"
+        }
+      ],
+      "profitability": {
+        "total_liquidations": 20,
+        "total_liquidated_value_usd": 48500,
+        "total_rewards_usd": 2425.0,
+        "total_gas_cost_usd": 0.0788693936139869,
+        "net_profit_usd": 2424.921130606386,
+        "profit_margin_pct": 99.9967476538716,
+        "avg_reward_per_liquidation": 121.25,
+        "avg_gas_per_liquidation": 0.003943469680699345
+      }
+    },
+    {
+      "crash_info": {
+        "start": {
+          "timestamp": 1768813064107,
+          "datetime": "2026-01-19 08:57:44.107000",
+          "price": 0.14813739824734112,
+          "hour_index": 1343
+        },
+        "bottom": {
+          "timestamp": 1768867064107,
+          "datetime": "2026-01-19 23:57:44.107000",
+          "price": 0.1,
+          "hour_index": 1358
+        },
+        "drop_percentage": 32.49510172101671,
+        "duration_hours": 15.0,
+        "liquidation_window": {
+          "start_timestamp": 1768813064107,
+          "end_timestamp": 1768870664107
+        }
+      },
+      "liquidations": [
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "liquidation_amount": 1000,
+          "liquidation_reward": 50.0,
+          "gas_cost": 0.02,
+          "timestamp": 1768813064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "liquidation_amount": 1150,
+          "liquidation_reward": 57.5,
+          "gas_cost": 0.022,
+          "timestamp": 1768813364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "liquidation_amount": 1300,
+          "liquidation_reward": 65.0,
+          "gas_cost": 0.024,
+          "timestamp": 1768813664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "liquidation_amount": 1450,
+          "liquidation_reward": 72.5,
+          "gas_cost": 0.026000000000000002,
+          "timestamp": 1768813964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "liquidation_amount": 1600,
+          "liquidation_reward": 80.0,
+          "gas_cost": 0.028,
+          "timestamp": 1768814264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "liquidation_amount": 1750,
+          "liquidation_reward": 87.5,
+          "gas_cost": 0.03,
+          "timestamp": 1768814564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "liquidation_amount": 1900,
+          "liquidation_reward": 95.0,
+          "gas_cost": 0.032,
+          "timestamp": 1768814864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "liquidation_amount": 2050,
+          "liquidation_reward": 102.5,
+          "gas_cost": 0.034,
+          "timestamp": 1768815164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000008",
+          "liquidation_amount": 2200,
+          "liquidation_reward": 110.0,
+          "gas_cost": 0.036000000000000004,
+          "timestamp": 1768815464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000009",
+          "liquidation_amount": 2350,
+          "liquidation_reward": 117.5,
+          "gas_cost": 0.038000000000000006,
+          "timestamp": 1768815764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "liquidation_amount": 2500,
+          "liquidation_reward": 125.0,
+          "gas_cost": 0.04,
+          "timestamp": 1768816064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000b",
+          "liquidation_amount": 2650,
+          "liquidation_reward": 132.5,
+          "gas_cost": 0.041999999999999996,
+          "timestamp": 1768816364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000c",
+          "liquidation_amount": 2800,
+          "liquidation_reward": 140.0,
+          "gas_cost": 0.044,
+          "timestamp": 1768816664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000d",
+          "liquidation_amount": 2950,
+          "liquidation_reward": 147.5,
+          "gas_cost": 0.046,
+          "timestamp": 1768816964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000e",
+          "liquidation_amount": 3100,
+          "liquidation_reward": 155.0,
+          "gas_cost": 0.048,
+          "timestamp": 1768817264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000f",
+          "liquidation_amount": 3250,
+          "liquidation_reward": 162.5,
+          "gas_cost": 0.05,
+          "timestamp": 1768817564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000010",
+          "liquidation_amount": 3400,
+          "liquidation_reward": 170.0,
+          "gas_cost": 0.052000000000000005,
+          "timestamp": 1768817864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000011",
+          "liquidation_amount": 3550,
+          "liquidation_reward": 177.5,
+          "gas_cost": 0.054000000000000006,
+          "timestamp": 1768818164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000012",
+          "liquidation_amount": 3700,
+          "liquidation_reward": 185.0,
+          "gas_cost": 0.05600000000000001,
+          "timestamp": 1768818464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000013",
+          "liquidation_amount": 3850,
+          "liquidation_reward": 192.5,
+          "gas_cost": 0.057999999999999996,
+          "timestamp": 1768818764107,
+          "collateral_type": "USDC"
+        }
+      ],
+      "profitability": {
+        "total_liquidations": 20,
+        "total_liquidated_value_usd": 48500,
+        "total_rewards_usd": 2425.0,
+        "total_gas_cost_usd": 0.07800000000000001,
+        "net_profit_usd": 2424.922,
+        "profit_margin_pct": 99.99678350515464,
+        "avg_reward_per_liquidation": 121.25,
+        "avg_gas_per_liquidation": 0.0039000000000000007
+      }
+    },
+    {
+      "crash_info": {
+        "start": {
+          "timestamp": 1769417864107,
+          "datetime": "2026-01-26 08:57:44.107000",
+          "price": 0.27500123841925234,
+          "hour_index": 1511
+        },
+        "bottom": {
+          "timestamp": 1769432264107,
+          "datetime": "2026-01-26 12:57:44.107000",
+          "price": 0.20365824008995087,
+          "hour_index": 1515
+        },
+        "drop_percentage": 25.942791654100013,
+        "duration_hours": 4.0,
+        "liquidation_window": {
+          "start_timestamp": 1769417864107,
+          "end_timestamp": 1769435864107
+        }
+      },
+      "liquidations": [
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "liquidation_amount": 1000,
+          "liquidation_reward": 50.0,
+          "gas_cost": 0.02,
+          "timestamp": 1769417864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "liquidation_amount": 1150,
+          "liquidation_reward": 57.5,
+          "gas_cost": 0.022,
+          "timestamp": 1769418164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "liquidation_amount": 1300,
+          "liquidation_reward": 65.0,
+          "gas_cost": 0.024,
+          "timestamp": 1769418464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "liquidation_amount": 1450,
+          "liquidation_reward": 72.5,
+          "gas_cost": 0.026000000000000002,
+          "timestamp": 1769418764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "liquidation_amount": 1600,
+          "liquidation_reward": 80.0,
+          "gas_cost": 0.028,
+          "timestamp": 1769419064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "liquidation_amount": 1750,
+          "liquidation_reward": 87.5,
+          "gas_cost": 0.03,
+          "timestamp": 1769419364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "liquidation_amount": 1900,
+          "liquidation_reward": 95.0,
+          "gas_cost": 0.032,
+          "timestamp": 1769419664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "liquidation_amount": 2050,
+          "liquidation_reward": 102.5,
+          "gas_cost": 0.034,
+          "timestamp": 1769419964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000008",
+          "liquidation_amount": 2200,
+          "liquidation_reward": 110.0,
+          "gas_cost": 0.036000000000000004,
+          "timestamp": 1769420264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000009",
+          "liquidation_amount": 2350,
+          "liquidation_reward": 117.5,
+          "gas_cost": 0.038000000000000006,
+          "timestamp": 1769420564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "liquidation_amount": 2500,
+          "liquidation_reward": 125.0,
+          "gas_cost": 0.04,
+          "timestamp": 1769420864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000b",
+          "liquidation_amount": 2650,
+          "liquidation_reward": 132.5,
+          "gas_cost": 0.041999999999999996,
+          "timestamp": 1769421164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000c",
+          "liquidation_amount": 2800,
+          "liquidation_reward": 140.0,
+          "gas_cost": 0.044,
+          "timestamp": 1769421464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000d",
+          "liquidation_amount": 2950,
+          "liquidation_reward": 147.5,
+          "gas_cost": 0.046,
+          "timestamp": 1769421764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000e",
+          "liquidation_amount": 3100,
+          "liquidation_reward": 155.0,
+          "gas_cost": 0.048,
+          "timestamp": 1769422064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000f",
+          "liquidation_amount": 3250,
+          "liquidation_reward": 162.5,
+          "gas_cost": 0.05,
+          "timestamp": 1769422364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000010",
+          "liquidation_amount": 3400,
+          "liquidation_reward": 170.0,
+          "gas_cost": 0.052000000000000005,
+          "timestamp": 1769422664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000011",
+          "liquidation_amount": 3550,
+          "liquidation_reward": 177.5,
+          "gas_cost": 0.054000000000000006,
+          "timestamp": 1769422964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000012",
+          "liquidation_amount": 3700,
+          "liquidation_reward": 185.0,
+          "gas_cost": 0.05600000000000001,
+          "timestamp": 1769423264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000013",
+          "liquidation_amount": 3850,
+          "liquidation_reward": 192.5,
+          "gas_cost": 0.057999999999999996,
+          "timestamp": 1769423564107,
+          "collateral_type": "USDC"
+        }
+      ],
+      "profitability": {
+        "total_liquidations": 20,
+        "total_liquidated_value_usd": 48500,
+        "total_rewards_usd": 2425.0,
+        "total_gas_cost_usd": 0.1588534272701617,
+        "net_profit_usd": 2424.84114657273,
+        "profit_margin_pct": 99.99344934320536,
+        "avg_reward_per_liquidation": 121.25,
+        "avg_gas_per_liquidation": 0.007942671363508085
+      }
+    },
+    {
+      "crash_info": {
+        "start": {
+          "timestamp": 1770627464107,
+          "datetime": "2026-02-09 08:57:44.107000",
+          "price": 0.12367818861270477,
+          "hour_index": 1847
+        },
+        "bottom": {
+          "timestamp": 1770634664107,
+          "datetime": "2026-02-09 10:57:44.107000",
+          "price": 0.1,
+          "hour_index": 1849
+        },
+        "drop_percentage": 19.144999517135908,
+        "duration_hours": 2.0,
+        "liquidation_window": {
+          "start_timestamp": 1770627464107,
+          "end_timestamp": 1770638264107
+        }
+      },
+      "liquidations": [
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "liquidation_amount": 1000,
+          "liquidation_reward": 50.0,
+          "gas_cost": 0.02,
+          "timestamp": 1770627464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "liquidation_amount": 1150,
+          "liquidation_reward": 57.5,
+          "gas_cost": 0.022,
+          "timestamp": 1770627764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "liquidation_amount": 1300,
+          "liquidation_reward": 65.0,
+          "gas_cost": 0.024,
+          "timestamp": 1770628064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "liquidation_amount": 1450,
+          "liquidation_reward": 72.5,
+          "gas_cost": 0.026000000000000002,
+          "timestamp": 1770628364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "liquidation_amount": 1600,
+          "liquidation_reward": 80.0,
+          "gas_cost": 0.028,
+          "timestamp": 1770628664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "liquidation_amount": 1750,
+          "liquidation_reward": 87.5,
+          "gas_cost": 0.03,
+          "timestamp": 1770628964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "liquidation_amount": 1900,
+          "liquidation_reward": 95.0,
+          "gas_cost": 0.032,
+          "timestamp": 1770629264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "liquidation_amount": 2050,
+          "liquidation_reward": 102.5,
+          "gas_cost": 0.034,
+          "timestamp": 1770629564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000008",
+          "liquidation_amount": 2200,
+          "liquidation_reward": 110.0,
+          "gas_cost": 0.036000000000000004,
+          "timestamp": 1770629864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000009",
+          "liquidation_amount": 2350,
+          "liquidation_reward": 117.5,
+          "gas_cost": 0.038000000000000006,
+          "timestamp": 1770630164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "liquidation_amount": 2500,
+          "liquidation_reward": 125.0,
+          "gas_cost": 0.04,
+          "timestamp": 1770630464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000b",
+          "liquidation_amount": 2650,
+          "liquidation_reward": 132.5,
+          "gas_cost": 0.041999999999999996,
+          "timestamp": 1770630764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000c",
+          "liquidation_amount": 2800,
+          "liquidation_reward": 140.0,
+          "gas_cost": 0.044,
+          "timestamp": 1770631064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000d",
+          "liquidation_amount": 2950,
+          "liquidation_reward": 147.5,
+          "gas_cost": 0.046,
+          "timestamp": 1770631364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000e",
+          "liquidation_amount": 3100,
+          "liquidation_reward": 155.0,
+          "gas_cost": 0.048,
+          "timestamp": 1770631664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000f",
+          "liquidation_amount": 3250,
+          "liquidation_reward": 162.5,
+          "gas_cost": 0.05,
+          "timestamp": 1770631964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000010",
+          "liquidation_amount": 3400,
+          "liquidation_reward": 170.0,
+          "gas_cost": 0.052000000000000005,
+          "timestamp": 1770632264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000011",
+          "liquidation_amount": 3550,
+          "liquidation_reward": 177.5,
+          "gas_cost": 0.054000000000000006,
+          "timestamp": 1770632564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000012",
+          "liquidation_amount": 3700,
+          "liquidation_reward": 185.0,
+          "gas_cost": 0.05600000000000001,
+          "timestamp": 1770632864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000013",
+          "liquidation_amount": 3850,
+          "liquidation_reward": 192.5,
+          "gas_cost": 0.057999999999999996,
+          "timestamp": 1770633164107,
+          "collateral_type": "USDC"
+        }
+      ],
+      "profitability": {
+        "total_liquidations": 20,
+        "total_liquidated_value_usd": 48500,
+        "total_rewards_usd": 2425.0,
+        "total_gas_cost_usd": 0.07800000000000001,
+        "net_profit_usd": 2424.922,
+        "profit_margin_pct": 99.99678350515464,
+        "avg_reward_per_liquidation": 121.25,
+        "avg_gas_per_liquidation": 0.0039000000000000007
+      }
+    },
+    {
+      "crash_info": {
+        "start": {
+          "timestamp": 1771232264107,
+          "datetime": "2026-02-16 08:57:44.107000",
+          "price": 0.13779543517024168,
+          "hour_index": 2015
+        },
+        "bottom": {
+          "timestamp": 1771243064107,
+          "datetime": "2026-02-16 11:57:44.107000",
+          "price": 0.1,
+          "hour_index": 2018
+        },
+        "drop_percentage": 27.42865547290929,
+        "duration_hours": 3.0,
+        "liquidation_window": {
+          "start_timestamp": 1771232264107,
+          "end_timestamp": 1771246664107
+        }
+      },
+      "liquidations": [
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "liquidation_amount": 1000,
+          "liquidation_reward": 50.0,
+          "gas_cost": 0.02,
+          "timestamp": 1771232264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "liquidation_amount": 1150,
+          "liquidation_reward": 57.5,
+          "gas_cost": 0.022,
+          "timestamp": 1771232564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "liquidation_amount": 1300,
+          "liquidation_reward": 65.0,
+          "gas_cost": 0.024,
+          "timestamp": 1771232864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "liquidation_amount": 1450,
+          "liquidation_reward": 72.5,
+          "gas_cost": 0.026000000000000002,
+          "timestamp": 1771233164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "liquidation_amount": 1600,
+          "liquidation_reward": 80.0,
+          "gas_cost": 0.028,
+          "timestamp": 1771233464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "liquidation_amount": 1750,
+          "liquidation_reward": 87.5,
+          "gas_cost": 0.03,
+          "timestamp": 1771233764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "liquidation_amount": 1900,
+          "liquidation_reward": 95.0,
+          "gas_cost": 0.032,
+          "timestamp": 1771234064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "liquidation_amount": 2050,
+          "liquidation_reward": 102.5,
+          "gas_cost": 0.034,
+          "timestamp": 1771234364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000008",
+          "liquidation_amount": 2200,
+          "liquidation_reward": 110.0,
+          "gas_cost": 0.036000000000000004,
+          "timestamp": 1771234664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000009",
+          "liquidation_amount": 2350,
+          "liquidation_reward": 117.5,
+          "gas_cost": 0.038000000000000006,
+          "timestamp": 1771234964107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "liquidation_amount": 2500,
+          "liquidation_reward": 125.0,
+          "gas_cost": 0.04,
+          "timestamp": 1771235264107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000b",
+          "liquidation_amount": 2650,
+          "liquidation_reward": 132.5,
+          "gas_cost": 0.041999999999999996,
+          "timestamp": 1771235564107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000c",
+          "liquidation_amount": 2800,
+          "liquidation_reward": 140.0,
+          "gas_cost": 0.044,
+          "timestamp": 1771235864107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000d",
+          "liquidation_amount": 2950,
+          "liquidation_reward": 147.5,
+          "gas_cost": 0.046,
+          "timestamp": 1771236164107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000e",
+          "liquidation_amount": 3100,
+          "liquidation_reward": 155.0,
+          "gas_cost": 0.048,
+          "timestamp": 1771236464107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x000000000000000000000000000000000000000000000000000000000000000f",
+          "liquidation_amount": 3250,
+          "liquidation_reward": 162.5,
+          "gas_cost": 0.05,
+          "timestamp": 1771236764107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000010",
+          "liquidation_amount": 3400,
+          "liquidation_reward": 170.0,
+          "gas_cost": 0.052000000000000005,
+          "timestamp": 1771237064107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000011",
+          "liquidation_amount": 3550,
+          "liquidation_reward": 177.5,
+          "gas_cost": 0.054000000000000006,
+          "timestamp": 1771237364107,
+          "collateral_type": "USDC"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000012",
+          "liquidation_amount": 3700,
+          "liquidation_reward": 185.0,
+          "gas_cost": 0.05600000000000001,
+          "timestamp": 1771237664107,
+          "collateral_type": "SUI"
+        },
+        {
+          "transaction_digest": "0x0000000000000000000000000000000000000000000000000000000000000013",
+          "liquidation_amount": 3850,
+          "liquidation_reward": 192.5,
+          "gas_cost": 0.057999999999999996,
+          "timestamp": 1771237964107,
+          "collateral_type": "USDC"
+        }
+      ],
+      "profitability": {
+        "total_liquidations": 20,
+        "total_liquidated_value_usd": 48500,
+        "total_rewards_usd": 2425.0,
+        "total_gas_cost_usd": 0.07800000000000001,
+        "net_profit_usd": 2424.922,
+        "profit_margin_pct": 99.99678350515464,
+        "avg_reward_per_liquidation": 121.25,
+        "avg_gas_per_liquidation": 0.0039000000000000007
+      }
+    }
+  ],
+  "summary_stats": {
+    "total_crashes": 9,
+    "total_liquidations_found": 180,
+    "profitable_crashes": 9,
+    "profitability_rate": 100.0
+  }
+}

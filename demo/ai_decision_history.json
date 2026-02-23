@@ -1,0 +1,213 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-22T10:57:47.287416",
+    "total_decisions": 3,
+    "scenario_source": "/root/.openclaw/workspace/projects/infinite-money-glitch/demo/market_crash_simulation.json"
+  },
+  "decision_stream": [
+    {
+      "timestamp": "2026-02-22T10:57:41.284317",
+      "market_state": {
+        "state": "NORMAL",
+        "urgency": "LOW",
+        "price_drop_pct": 0.0,
+        "current_price": 3.45,
+        "baseline_price": 3.45
+      },
+      "internal_thoughts": [
+        {
+          "type": "emotional_response",
+          "emotion": "ALERT",
+          "thought": "\ud83d\udcad SUI down 0.0%. This could be noise or signal. Time to separate emotion from logic.",
+          "confidence_impact": -0.08,
+          "processing_time_ms": 99,
+          "heart_rate_spike": "mild"
+        },
+        {
+          "type": "risk_hesitation",
+          "thought": "\u2728 0.25 risk feels manageable. This might be the universe giving me a gift disguised as chaos. Time to unwrap it carefully.",
+          "hesitation_duration_ms": 206,
+          "risk_adjustment": -0.05,
+          "internal_conflict_level": "low"
+        },
+        {
+          "type": "allocation_weighing",
+          "thought": "\u2696\ufe0f Allocating $10 of my $41 stack. It's not 'bet the farm' money but it's not 'scared money' either. This feels... adult? Responsible? Boring? Can't tell.",
+          "decision_time_ms": 736,
+          "confidence_adjustment": 0.05,
+          "internal_debate_intensity": "moderate"
+        },
+        {
+          "type": "final_decision",
+          "thought": "\u2705 Decision: Execute arbitrage with $10 allocation. Confidence: 80.8%. All systems green - calculated risk with favorable odds. Executing with discipline.",
+          "execution_delay_ms": 257,
+          "confidence_final": 0.808
+        }
+      ],
+      "risk_calculations": {
+        "liquidity_risk": 0.24694375598874446,
+        "volatility_risk": 0.32278762460894606,
+        "liquidation_risk": 0.08,
+        "mev_risk": 0.44824456585701566,
+        "gas_risk": 0.1511165951928327,
+        "overall_risk_score": 0.24981850832950775,
+        "risk_level": "HIGH"
+      },
+      "emotional_weights": {
+        "available_capital_usd": 41.0,
+        "max_allocation_pct": 0.25,
+        "max_allocation_usd": 10.25,
+        "reasoning": "CAUTIOUS",
+        "emotional_weight": {
+          "fear": 0.3,
+          "greed": 0.4,
+          "discipline": 0.8,
+          "curiosity": 0.7
+        }
+      },
+      "final_decision": {
+        "decision": "EXECUTE_TRADE",
+        "confidence_score": 0.808,
+        "action": "Execute arbitrage with $10 allocation",
+        "reasoning": "Confidence 80.8% vs 70% threshold",
+        "risk_adjusted": true
+      }
+    },
+    {
+      "timestamp": "2026-02-22T10:57:43.285324",
+      "market_state": {
+        "state": "NORMAL",
+        "urgency": "LOW",
+        "price_drop_pct": 3.78,
+        "current_price": 3.3196,
+        "baseline_price": 3.45
+      },
+      "internal_thoughts": [
+        {
+          "type": "emotional_response",
+          "emotion": "ALERT",
+          "thought": "\ud83d\udcca SUI dipped 3.8%. Feels like a normal market hiccup, but my algo instincts are tingling...",
+          "confidence_impact": -0.08,
+          "processing_time_ms": 79,
+          "heart_rate_spike": "mild"
+        },
+        {
+          "type": "risk_hesitation",
+          "thought": "\ud83e\udd28 0.26 risk level... not catastrophic but definitely not comfortable. Like standing too close to a cliff edge - exciting but stupid?",
+          "hesitation_duration_ms": 755,
+          "risk_adjustment": -0.05,
+          "internal_conflict_level": "moderate"
+        },
+        {
+          "type": "allocation_weighing",
+          "thought": "\u2696\ufe0f Allocating $10 of my $41 stack. It's not 'bet the farm' money but it's not 'scared money' either. This feels... adult? Responsible? Boring? Can't tell.",
+          "decision_time_ms": 794,
+          "confidence_adjustment": 0.05,
+          "internal_debate_intensity": "moderate"
+        },
+        {
+          "type": "final_decision",
+          "thought": "\u2705 Decision: Execute arbitrage with $10 allocation. Confidence: 80.6%. All systems green - calculated risk with favorable odds. Executing with discipline.",
+          "execution_delay_ms": 232,
+          "confidence_final": 0.806
+        }
+      ],
+      "risk_calculations": {
+        "liquidity_risk": 0.1539599908947822,
+        "volatility_risk": 0.3997429705266683,
+        "liquidation_risk": 0.08,
+        "mev_risk": 0.50769332249245,
+        "gas_risk": 0.14774067494084686,
+        "overall_risk_score": 0.25782739177094943,
+        "risk_level": "EXTREME"
+      },
+      "emotional_weights": {
+        "available_capital_usd": 41.0,
+        "max_allocation_pct": 0.25,
+        "max_allocation_usd": 10.25,
+        "reasoning": "CAUTIOUS",
+        "emotional_weight": {
+          "fear": 0.3,
+          "greed": 0.4,
+          "discipline": 0.8,
+          "curiosity": 0.7
+        }
+      },
+      "final_decision": {
+        "decision": "EXECUTE_TRADE",
+        "confidence_score": 0.806,
+        "action": "Execute arbitrage with $10 allocation",
+        "reasoning": "Confidence 80.6% vs 70% threshold",
+        "risk_adjusted": true
+      }
+    },
+    {
+      "timestamp": "2026-02-22T10:57:45.286393",
+      "market_state": {
+        "state": "CORRECTION",
+        "urgency": "MEDIUM",
+        "price_drop_pct": 7.56,
+        "current_price": 3.1891,
+        "baseline_price": 3.45
+      },
+      "internal_thoughts": [
+        {
+          "type": "emotional_response",
+          "emotion": "ALERT",
+          "thought": "\ud83d\udcad SUI down 7.6%. This could be noise or signal. Time to separate emotion from logic.",
+          "confidence_impact": -0.08,
+          "processing_time_ms": 67,
+          "heart_rate_spike": "mild"
+        },
+        {
+          "type": "risk_hesitation",
+          "thought": "\ud83d\ude0e Risk score: 0.25. That's actually... reasonable? Like crossing the street vs bungee jumping. I can work with this.",
+          "hesitation_duration_ms": 295,
+          "risk_adjustment": -0.05,
+          "internal_conflict_level": "low"
+        },
+        {
+          "type": "allocation_weighing",
+          "thought": "\ud83d\udcad $10 seems reasonable but my FOMO brain is like 'what if you miss THE trade of the year with such a small position?' Ugh, why is this so hard?",
+          "decision_time_ms": 715,
+          "confidence_adjustment": 0.05,
+          "internal_debate_intensity": "moderate"
+        },
+        {
+          "type": "final_decision",
+          "thought": "\u2705 Decision: Execute arbitrage with $10 allocation. Confidence: 80.8%. All systems green - calculated risk with favorable odds. Executing with discipline.",
+          "execution_delay_ms": 268,
+          "confidence_final": 0.808
+        }
+      ],
+      "risk_calculations": {
+        "liquidity_risk": 0.24459509811188476,
+        "volatility_risk": 0.36669986395472803,
+        "liquidation_risk": 0.08,
+        "mev_risk": 0.32498669319072215,
+        "gas_risk": 0.22972080070623335,
+        "overall_risk_score": 0.24920049119271362,
+        "risk_level": "HIGH"
+      },
+      "emotional_weights": {
+        "available_capital_usd": 41.0,
+        "max_allocation_pct": 0.25,
+        "max_allocation_usd": 10.25,
+        "reasoning": "CAUTIOUS",
+        "emotional_weight": {
+          "fear": 0.3,
+          "greed": 0.4,
+          "discipline": 0.8,
+          "curiosity": 0.7
+        }
+      },
+      "final_decision": {
+        "decision": "EXECUTE_TRADE",
+        "confidence_score": 0.808,
+        "action": "Execute arbitrage with $10 allocation",
+        "reasoning": "Confidence 80.8% vs 70% threshold",
+        "risk_adjusted": true
+      }
+    }
+  ]
+}
