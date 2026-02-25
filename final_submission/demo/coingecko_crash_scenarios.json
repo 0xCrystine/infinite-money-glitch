@@ -1,0 +1,343 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-22T08:58:16.584550",
+    "data_source": "CoinGecko API",
+    "total_crashes_found": 180,
+    "data_period_days": 30
+  },
+  "scenarios": [
+    {
+      "metadata": {
+        "crash_date": "2026-02-02T19:58:16.558000",
+        "crash_severity": "-31.04%",
+        "replay_duration_minutes": 13,
+        "compression_ratio": "12h real time -> ~13min demo time",
+        "generated_at": "2026-02-22T08:58:16.584830"
+      },
+      "crash_info": {
+        "timestamp": "2026-02-02T19:58:16.558000",
+        "timestamp_ms": 1770062296558,
+        "price_before": 0.9592059713723009,
+        "price_after": 0.6614256801926605,
+        "drop_pct": 31.04,
+        "drop_amount": 0.2978
+      },
+      "timeline": [
+        {
+          "timestamp": "2026-02-22T08:58:16.584694",
+          "original_timestamp": "2026-02-02T13:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.8472,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T08:59:16.584694",
+          "original_timestamp": "2026-02-02T14:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.7608,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:00:16.584694",
+          "original_timestamp": "2026-02-02T15:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.9023,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:01:16.584694",
+          "original_timestamp": "2026-02-02T16:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.8405,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:02:16.584694",
+          "original_timestamp": "2026-02-02T17:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.7323,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:03:16.584694",
+          "original_timestamp": "2026-02-02T18:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.8324,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:04:16.584694",
+          "original_timestamp": "2026-02-02T19:58:16.558000",
+          "phase": "crash_moment",
+          "sui_price": 0.6614,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:05:16.584694",
+          "original_timestamp": "2026-02-02T20:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.6917,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:06:16.584694",
+          "original_timestamp": "2026-02-02T21:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.8627,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:07:16.584694",
+          "original_timestamp": "2026-02-02T22:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.8218,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:08:16.584694",
+          "original_timestamp": "2026-02-02T23:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.7808,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:09:16.584694",
+          "original_timestamp": "2026-02-03T00:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.6915,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:10:16.584694",
+          "original_timestamp": "2026-02-03T01:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.7227,
+          "compressed_ratio": "1h -> 1min"
+        }
+      ],
+      "scenario_id": "crash_1"
+    },
+    {
+      "metadata": {
+        "crash_date": "2026-02-04T08:58:16.558000",
+        "crash_severity": "-31.03%",
+        "replay_duration_minutes": 13,
+        "compression_ratio": "12h real time -> ~13min demo time",
+        "generated_at": "2026-02-22T08:58:16.585008"
+      },
+      "crash_info": {
+        "timestamp": "2026-02-04T08:58:16.558000",
+        "timestamp_ms": 1770195496558,
+        "price_before": 0.9331684915888722,
+        "price_after": 0.6435907057390977,
+        "drop_pct": 31.03,
+        "drop_amount": 0.2896
+      },
+      "timeline": [
+        {
+          "timestamp": "2026-02-22T08:58:16.584897",
+          "original_timestamp": "2026-02-04T02:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.9332,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T08:59:16.584897",
+          "original_timestamp": "2026-02-04T03:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.7541,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:00:16.584897",
+          "original_timestamp": "2026-02-04T04:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.9275,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:01:16.584897",
+          "original_timestamp": "2026-02-04T05:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.8205,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:02:16.584897",
+          "original_timestamp": "2026-02-04T06:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.8354,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:03:16.584897",
+          "original_timestamp": "2026-02-04T07:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.697,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:04:16.584897",
+          "original_timestamp": "2026-02-04T08:58:16.558000",
+          "phase": "crash_moment",
+          "sui_price": 0.6436,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:05:16.584897",
+          "original_timestamp": "2026-02-04T09:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.6644,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:06:16.584897",
+          "original_timestamp": "2026-02-04T10:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.6614,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:07:16.584897",
+          "original_timestamp": "2026-02-04T11:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.949,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:08:16.584897",
+          "original_timestamp": "2026-02-04T12:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.7867,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:09:16.584897",
+          "original_timestamp": "2026-02-04T13:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.9131,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:10:16.584897",
+          "original_timestamp": "2026-02-04T14:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.8794,
+          "compressed_ratio": "1h -> 1min"
+        }
+      ],
+      "scenario_id": "crash_2"
+    },
+    {
+      "metadata": {
+        "crash_date": "2026-02-03T18:58:16.558000",
+        "crash_severity": "-29.95%",
+        "replay_duration_minutes": 13,
+        "compression_ratio": "12h real time -> ~13min demo time",
+        "generated_at": "2026-02-22T08:58:16.585179"
+      },
+      "crash_info": {
+        "timestamp": "2026-02-03T18:58:16.558000",
+        "timestamp_ms": 1770145096558,
+        "price_before": 0.9200503079979476,
+        "price_after": 0.6445176675835069,
+        "drop_pct": 29.95,
+        "drop_amount": 0.2755
+      },
+      "timeline": [
+        {
+          "timestamp": "2026-02-22T08:58:16.585068",
+          "original_timestamp": "2026-02-03T12:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.6891,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T08:59:16.585068",
+          "original_timestamp": "2026-02-03T13:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.6835,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:00:16.585068",
+          "original_timestamp": "2026-02-03T14:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.6983,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:01:16.585068",
+          "original_timestamp": "2026-02-03T15:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.6835,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:02:16.585068",
+          "original_timestamp": "2026-02-03T16:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.849,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:03:16.585068",
+          "original_timestamp": "2026-02-03T17:58:16.558000",
+          "phase": "pre_crash",
+          "sui_price": 0.9201,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:04:16.585068",
+          "original_timestamp": "2026-02-03T18:58:16.558000",
+          "phase": "crash_moment",
+          "sui_price": 0.6445,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:05:16.585068",
+          "original_timestamp": "2026-02-03T19:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.8098,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:06:16.585068",
+          "original_timestamp": "2026-02-03T20:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.6893,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:07:16.585068",
+          "original_timestamp": "2026-02-03T21:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.8484,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:08:16.585068",
+          "original_timestamp": "2026-02-03T22:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.7702,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:09:16.585068",
+          "original_timestamp": "2026-02-03T23:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.7376,
+          "compressed_ratio": "1h -> 1min"
+        },
+        {
+          "timestamp": "2026-02-22T09:10:16.585068",
+          "original_timestamp": "2026-02-04T00:58:16.558000",
+          "phase": "post_crash",
+          "sui_price": 0.832,
+          "compressed_ratio": "1h -> 1min"
+        }
+      ],
+      "scenario_id": "crash_3"
+    }
+  ]
+}

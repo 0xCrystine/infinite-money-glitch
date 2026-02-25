@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-22T07:57:37.575464",
+    "total_scenarios": 10,
+    "attack_types": [
+      "sandwich",
+      "frontrun",
+      "backrun"
+    ],
+    "description": "MEV attack simulations for arbitrage bot testing"
+  },
+  "scenarios": [
+    {
+      "timestamp": "2026-02-22T07:57:37.575387",
+      "phase": "pre_attack",
+      "attack_type": "sandwich",
+      "prices": {
+        "SUI/USDC": 3.45,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "Normal market state before attack",
+      "gas_prices": {
+        "fast": 0.001,
+        "standard": 0.0005
+      },
+      "mempool_activity": "normal"
+    },
+    {
+      "timestamp": "2026-02-22T07:58:07.575387",
+      "phase": "detection",
+      "attack_type": "sandwich",
+      "prices": {
+        "SUI/USDC": 3.45,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "MEV bot detects large swap in mempool: 1000 SUI -> USDC",
+      "pending_transaction": {
+        "size": "1000 SUI",
+        "direction": "SUI->USDC",
+        "estimated_slippage": "2.3%"
+      },
+      "gas_prices": {
+        "fast": 0.001,
+        "standard": 0.0005
+      },
+      "mempool_activity": "normal"
+    },
+    {
+      "timestamp": "2026-02-22T07:58:12.575387",
+      "phase": "frontrun",
+      "attack_type": "sandwich",
+      "prices": {
+        "SUI/USDC": 3.5121,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "MEV bot front-runs with 500 SUI buy order",
+      "mev_transaction": {
+        "action": "buy",
+        "amount": "500 SUI",
+        "gas_price": 0.0015,
+        "expected_profit": "18 USDC"
+      },
+      "gas_prices": {
+        "fast": 0.0015,
+        "standard": 0.0005
+      },
+      "mempool_activity": "congested"
+    },
+    {
+      "timestamp": "2026-02-22T07:58:22.575387",
+      "phase": "victim_execution",
+      "attack_type": "sandwich",
+      "prices": {
+        "SUI/USDC": 3.5893662,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "Victim's large transaction executes at worse price",
+      "victim_impact": {
+        "intended_price": 3.45,
+        "actual_price": 3.5893662,
+        "extra_cost": "40 USDC"
+      },
+      "gas_prices": {
+        "fast": 0.0015,
+        "standard": 0.0005
+      },
+      "mempool_activity": "congested"
+    },
+    {
+      "timestamp": "2026-02-22T07:58:27.575387",
+      "phase": "backrun",
+      "attack_type": "sandwich",
+      "prices": {
+        "SUI/USDC": 3.4776000000000002,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "MEV bot back-runs with sell order to complete sandwich",
+      "mev_transaction": {
+        "action": "sell",
+        "amount": "500 SUI",
+        "gas_price": 0.001,
+        "realized_profit": "25 USDC"
+      },
+      "attack_summary": {
+        "total_profit": "25 USDC",
+        "victim_loss": "40 USDC",
+        "attack_duration": "20 seconds"
+      },
+      "gas_prices": {
+        "fast": 0.001,
+        "standard": 0.0005
+      },
+      "mempool_activity": "normalizing"
+    },
+    {
+      "timestamp": "2026-02-22T08:27:37.575387",
+      "phase": "opportunity_detection",
+      "attack_type": "frontrun",
+      "prices": {
+        "SUI/USDC": 3.45,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "MEV bot detects arbitrage opportunity in mempool",
+      "arbitrage_opportunity": {
+        "profit_potential": "50 USDC",
+        "route": "Cetus -> Turbos -> Cetus",
+        "competition": "2 other bots detected same opportunity"
+      },
+      "gas_prices": {
+        "fast": 0.001,
+        "standard": 0.0005
+      }
+    },
+    {
+      "timestamp": "2026-02-22T08:27:47.575387",
+      "phase": "gas_war",
+      "attack_type": "frontrun",
+      "prices": {
+        "SUI/USDC": 3.45,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "Gas war escalates as bots compete",
+      "gas_competition": {
+        "bot_a_bid": 0.005,
+        "bot_b_bid": 0.008,
+        "our_bot_bid": 0.01,
+        "profit_after_gas": "20 USDC"
+      },
+      "gas_prices": {
+        "fast": 0.01,
+        "standard": 0.0005
+      },
+      "mempool_activity": "gas_war"
+    },
+    {
+      "timestamp": "2026-02-22T08:28:02.575387",
+      "phase": "execution",
+      "attack_type": "frontrun",
+      "prices": {
+        "SUI/USDC": 3.46725,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "Winning MEV bot executes arbitrage",
+      "execution_result": {
+        "winner": "bot_c (highest gas bid: 0.012)",
+        "profit_realized": "18 USDC",
+        "gas_cost": "32 USDC",
+        "net_result": "-14 USDC (loss due to gas war)"
+      },
+      "gas_prices": {
+        "fast": 0.001,
+        "standard": 0.0005
+      },
+      "lesson": "Gas wars can make MEV unprofitable"
+    },
+    {
+      "timestamp": "2026-02-22T08:57:37.575387",
+      "phase": "opportunity_creation",
+      "attack_type": "backrun",
+      "prices": {
+        "SUI/USDC": 3.45,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "Large transaction creates price imbalance",
+      "trigger_transaction": {
+        "size": "2000 USDC -> SUI",
+        "price_impact": "1.8%",
+        "new_pool_state": "SUI underpriced by 1.5%"
+      }
+    },
+    {
+      "timestamp": "2026-02-22T08:57:57.575387",
+      "phase": "backrun_execution",
+      "attack_type": "backrun",
+      "prices": {
+        "SUI/USDC": 3.39825,
+        "SUI/USDT": 3.44,
+        "USDC/USDT": 0.9998
+      },
+      "description": "MEV bot back-runs to arbitrage price difference",
+      "arbitrage_execution": {
+        "buy_amount": "800 SUI",
+        "buy_price": 3.39825,
+        "target_sell_price": 3.4569,
+        "estimated_profit": "35 USDC"
+      }
+    }
+  ],
+  "defense_strategies": {
+    "private_mempool": "Use private transaction pools to avoid detection",
+    "gas_optimization": "Optimize gas usage to reduce MEV profitability",
+    "batch_transactions": "Bundle multiple operations to reduce attack surface",
+    "timing_randomization": "Add random delays to avoid predictable patterns"
+  }
+}

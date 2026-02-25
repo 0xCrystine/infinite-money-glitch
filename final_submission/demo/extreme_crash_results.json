@@ -1,0 +1,172 @@
+{
+  "timeline": [
+    {
+      "time": "15:03:28",
+      "price": 1.245,
+      "change_1m": 0.002,
+      "volume_spike": 1.2,
+      "phase": "normal"
+    },
+    {
+      "time": "15:04:28",
+      "price": 1.1454000000000002,
+      "change_1m": -0.08,
+      "volume_spike": 3.0,
+      "phase": "crash",
+      "severity": "severe"
+    },
+    {
+      "time": "15:05:28",
+      "price": 1.0582500000000001,
+      "change_1m": -0.06999999999999999,
+      "volume_spike": 3.8,
+      "phase": "crash",
+      "severity": "severe"
+    },
+    {
+      "time": "15:06:28",
+      "price": 0.9337500000000001,
+      "change_1m": -0.1,
+      "volume_spike": 4.6,
+      "phase": "crash",
+      "severity": "severe"
+    },
+    {
+      "time": "15:07:28",
+      "price": 0.8092500000000001,
+      "change_1m": -0.09999999999999998,
+      "volume_spike": 5.4,
+      "phase": "crash",
+      "severity": "extreme"
+    },
+    {
+      "time": "15:08:28",
+      "price": 0.6225,
+      "change_1m": -0.15000000000000002,
+      "volume_spike": 6.2,
+      "phase": "crash",
+      "severity": "extreme"
+    },
+    {
+      "time": "15:09:28",
+      "price": 0.7221,
+      "change_1m": 0.08,
+      "volume_spike": 4.2,
+      "phase": "dead_cat_bounce"
+    }
+  ],
+  "decisions": [
+    {
+      "timestamp": "15:03:28",
+      "price": 1.245,
+      "analysis": {},
+      "risk_assessment": {
+        "portfolio_impact": "0.2%",
+        "liquidation_risk": "1%",
+        "mev_opportunity": "0.5%",
+        "market_fear_index": 0.02
+      },
+      "action": "MONITOR",
+      "reasoning": "Normal market conditions. Maintaining arbitrage strategies.",
+      "emotional_state": "focused",
+      "confidence": 0.9
+    },
+    {
+      "timestamp": "15:04:28",
+      "price": 1.1454000000000002,
+      "analysis": {},
+      "risk_assessment": {
+        "portfolio_impact": "8.0%",
+        "liquidation_risk": "27%",
+        "mev_opportunity": "20.0%",
+        "market_fear_index": 0.8
+      },
+      "action": "REDUCE_EXPOSURE",
+      "reasoning": "Significant volatility detected. Reducing position sizes by 30%.",
+      "emotional_state": "concerned",
+      "confidence": 0.7
+    },
+    {
+      "timestamp": "15:05:28",
+      "price": 1.0582500000000001,
+      "analysis": {},
+      "risk_assessment": {
+        "portfolio_impact": "7.0%",
+        "liquidation_risk": "23%",
+        "mev_opportunity": "17.5%",
+        "market_fear_index": 0.7
+      },
+      "action": "REDUCE_EXPOSURE",
+      "reasoning": "Significant volatility detected. Reducing position sizes by 30%.",
+      "emotional_state": "concerned",
+      "confidence": 0.7
+    },
+    {
+      "timestamp": "15:06:28",
+      "price": 0.9337500000000001,
+      "analysis": {},
+      "risk_assessment": {
+        "portfolio_impact": "10.0%",
+        "liquidation_risk": "33%",
+        "mev_opportunity": "25.0%",
+        "market_fear_index": 1.0
+      },
+      "action": "REDUCE_EXPOSURE",
+      "reasoning": "Significant volatility detected. Reducing position sizes by 30%.",
+      "emotional_state": "concerned",
+      "confidence": 0.7
+    },
+    {
+      "timestamp": "15:07:28",
+      "price": 0.8092500000000001,
+      "analysis": {},
+      "risk_assessment": {
+        "portfolio_impact": "10.0%",
+        "liquidation_risk": "33%",
+        "mev_opportunity": "25.0%",
+        "market_fear_index": 0.9999999999999998
+      },
+      "action": "REDUCE_EXPOSURE",
+      "reasoning": "Significant volatility detected. Reducing position sizes by 30%.",
+      "emotional_state": "concerned",
+      "confidence": 0.7
+    },
+    {
+      "timestamp": "15:08:28",
+      "price": 0.6225,
+      "analysis": {},
+      "risk_assessment": {
+        "portfolio_impact": "15.0%",
+        "liquidation_risk": "50%",
+        "mev_opportunity": "37.5%",
+        "market_fear_index": 1.5000000000000002
+      },
+      "action": "DEFENSIVE_MODE",
+      "reasoning": "Severe market stress. Pausing new positions, monitoring liquidations.",
+      "emotional_state": "anxious",
+      "confidence": 0.5
+    },
+    {
+      "timestamp": "15:09:28",
+      "price": 0.7221,
+      "analysis": {},
+      "risk_assessment": {
+        "portfolio_impact": "8.0%",
+        "liquidation_risk": "27%",
+        "mev_opportunity": "20.0%",
+        "market_fear_index": 0.8
+      },
+      "action": "CAUTIOUS_REENTRY",
+      "reasoning": "Potential bounce detected, but could be false recovery. Testing waters with 10% allocation.",
+      "emotional_state": "hopeful_but_wary",
+      "confidence": 0.4
+    }
+  ],
+  "summary": {
+    "start_price": 1.245,
+    "end_price": 0.7221,
+    "total_decline": 0.4200000000000001,
+    "duration_minutes": 7,
+    "ai_actions": 7
+  }
+}
