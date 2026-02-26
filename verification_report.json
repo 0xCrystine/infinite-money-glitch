@@ -1,0 +1,147 @@
+{
+  "timestamp": "2026-02-25T14:31:24.410483+00:00",
+  "project_root": "/root/.openclaw/workspace/projects/infinite-money-glitch",
+  "total_deliverables": 7,
+  "verified_count": 7,
+  "failed_count": 0,
+  "warnings": [],
+  "errors": [],
+  "deliverables": {
+    "demo_video_script": {
+      "name": "demo_video_script",
+      "status": "verified",
+      "reason": "All checks passed",
+      "details": {
+        "keywords_check": {
+          "required": [
+            "hackathon",
+            "video",
+            "script",
+            "arbitrage"
+          ],
+          "missing": [],
+          "found_all": true
+        }
+      },
+      "file_info": {
+        "size": 4273,
+        "path": "/root/.openclaw/workspace/projects/infinite-money-glitch/demo/hackathon_video_script.md",
+        "last_modified": 1772029805.9920065
+      }
+    },
+    "demo_footage": {
+      "name": "demo_footage",
+      "status": "verified",
+      "reason": "All checks passed",
+      "details": {
+        "keywords_check": {
+          "required": [
+            "INFINITE MONEY GLITCH",
+            "arbitrage",
+            "profit"
+          ],
+          "missing": [],
+          "found_all": true
+        }
+      },
+      "file_info": {
+        "size": 3800,
+        "path": "/root/.openclaw/workspace/projects/infinite-money-glitch/demo/hackathon_demo_footage.txt",
+        "last_modified": 1772029773.112986
+      }
+    },
+    "end_to_end_test": {
+      "name": "end_to_end_test",
+      "status": "verified",
+      "reason": "All checks passed",
+      "details": {
+        "keywords_check": {
+          "required": [
+            "test",
+            "arbitrage",
+            "verification"
+          ],
+          "missing": [],
+          "found_all": true
+        }
+      },
+      "file_info": {
+        "size": 13545,
+        "path": "/root/.openclaw/workspace/projects/infinite-money-glitch/end_to_end_test.py",
+        "last_modified": 1772028297.9593625
+      }
+    },
+    "readme_documentation": {
+      "name": "readme_documentation",
+      "status": "verified",
+      "reason": "All checks passed",
+      "details": {
+        "keywords_check": {
+          "required": [
+            "Crystine",
+            "arbitrage",
+            "Sui",
+            "OpenClaw"
+          ],
+          "missing": [],
+          "found_all": true
+        }
+      },
+      "file_info": {
+        "size": 8004,
+        "path": "/root/.openclaw/workspace/projects/infinite-money-glitch/README.md",
+        "last_modified": 1771864075.301203
+      }
+    },
+    "lablab_submission": {
+      "name": "lablab_submission",
+      "status": "verified",
+      "reason": "All checks passed",
+      "details": {
+        "keywords_check": {
+          "required": [
+            "LabLab",
+            "hackathon",
+            "submission"
+          ],
+          "missing": [],
+          "found_all": true
+        }
+      },
+      "file_info": {
+        "size": 7656,
+        "path": "/root/.openclaw/workspace/projects/infinite-money-glitch/LABLAB_SUBMISSION.md",
+        "last_modified": 1771865897.2316391
+      }
+    },
+    "source_code": {
+      "name": "source_code",
+      "status": "verified",
+      "reason": "Found 3 files",
+      "details": {},
+      "file_info": {
+        "directory": "/root/.openclaw/workspace/projects/infinite-money-glitch/src/arbitrage",
+        "files_count": 3,
+        "files": [
+          "/root/.openclaw/workspace/projects/infinite-money-glitch/src/arbitrage/simple_arbitrage.py",
+          "/root/.openclaw/workspace/projects/infinite-money-glitch/src/arbitrage/sui_dex_connector.py",
+          "/root/.openclaw/workspace/projects/infinite-money-glitch/src/arbitrage/connectors/sui_dex_connector.py"
+        ]
+      }
+    },
+    "verification_system": {
+      "name": "verification_system",
+      "status": "verified",
+      "reason": "Found 1 files",
+      "details": {},
+      "file_info": {
+        "directory": "/root/.openclaw/workspace/projects/infinite-money-glitch/src/verification",
+        "files_count": 1,
+        "files": [
+          "/root/.openclaw/workspace/projects/infinite-money-glitch/src/verification/trade_verifier.py"
+        ]
+      }
+    }
+  },
+  "overall_status": "ready_for_submission"
+}
